@@ -3,9 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=}, initial-scale=1.0">
-    <title>Document</title>
+    <title>Formularios</title>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+> 
 </head>
 <body>
+    <main class="container">
+        <h1>Formularios + inputs</h1>
+        <form>
+            <h2>Inputs</h2>
+
+            <label for="input1">Input tipo texto</label>
+            <input id="input1" placeholder="Join a text"/>
+
+            <label> Input (solo lectura)</label>
+            <input readonly value="copy this code" placeholder="input only read" type="text"/>
+
+            <label> Input (solo lectura)</label>
+            <input disabled placeholder="input desactivated" type="text"/>
+
+            <label> Input (solo lectura)</label>
+            <input placeholder="old Ejem. 18" type="number" min="18" max="90"/>
+
+            <label> Input (solo lectura)</label>
+            <input placeholder="correo Ej. correo@mail.com" type="email"/>
+
+            <label> Input Range</label>
+            <input type="range" min="0" max="100" step="20"/>
+
+            <label> Input phone </label>
+            <input placeholder="number phone Ej. 921356987" type="tel"/>
+
+            <label> Enlace </label>
+            <input placeholder="Ej. misitio.com" type="url"/>
+
+            <label> Input password </label>
+            <input placeholder="password" type="password"/>
+            
+            <label> Input color </label>
+            <input type="color"/>
+
+            <label> Input search </label>
+            <input type="search"/>
+
+            <label> Select your file </label>
+            <input type="file" accept=".pdf"/>
+
+            <label> Select your file </label>
+            <input type="file" accept=".pdf" multiple/>
+
+            <input type="hidden" value="datos ocultos">
+            <input type="submit" value="GUARDAR">
+            <input type="button" value="Hi, i am a button">
+            <button> Hi again </button>
+         </form>
+         <p></p>
+         <form>
+            <h2>Input tipo fecha</h2>
+            <label>Date</label>
+            <input type="date">
+
+            <label>Time</label>
+            <input type="time">
+
+            <label>month</label>
+            <input type="month">
+         </form>
+
+         <form>
+            <h2>Textarea</h2>
+            <label><textarea placeholder="write a descriptión about you" rows="6" cols="4"> Hi, everyone</textarea></label>
+         </form>
+
+         <form>
+            <h2> Selecs </h2>
+            
+         </form>
+    </main>
     
 </body>
 </html>
